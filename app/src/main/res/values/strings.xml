@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">RestauranteApp</string>
+    <string name="restaurante_logo_desc">Logo del restaurante</string>
+    <string name="pastel_choclo_desc">Imagen de un plato de pastel de choclo</string>
+    <string name="cazuela_desc">Imagen de un plato de cazuela</string>
+    <string name="pastel_choclo_nombre">Pastel de Choclo</string>
+    <string name="cazuela_nombre">Cazuela</string>
+    <string name="cantidad_hint">Cant.</string>
+    <string name="subtotal_default">$0</string>
+    <string name="comida_label">Comida</string>
+    <string name="propina_label">Propina</string>
+    <string name="total_label">TOTAL</string>
+    <string name="total_default">$0</string>
+    <string name="propina_default">$0</string>
+</resources>
